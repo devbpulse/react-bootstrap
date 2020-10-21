@@ -16,9 +16,9 @@
     "url": "git+https://github.com/react-bootstrap/react-bootstrap.git"
   },
   "scripts": {
-    "start": "yarn develop",
+    "start": "node init && yarn develop",
     "develop": "gatsby develop",
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "deploy": "gatsby build --prefix-paths && yarn push-docs",
     "push-docs": "gh-pages -d public --branch master --repo \"https://github.com/react-bootstrap/react-bootstrap.github.io.git\"",
     "sort": "import-sort 'src/pages/**/*.js'"
@@ -64,9 +64,9 @@
     "node-sass": "^4.14.1",
     "prismjs": "^1.22.0",
     "prop-types": "^15.7.2",
-    "react": "^16.14.0",
+    "react": "^17.0.0",
     "react-docgen": "^5.3.0",
-    "react-dom": "^16.14.0",
+    "react-dom": "^17.0.0",
     "react-live": "^2.2.2",
     "remark-slug": "^6.0.0",
     "shakespeare-data": "^3.0.0",
